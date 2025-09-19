@@ -1,0 +1,65 @@
+GET http://localhost:3000/todos/all
+
+###
+
+GET http://localhost:3000/todos/?status=TO%20DO
+
+###
+
+GET http://localhost:3000/todos/?priority=HIGH
+
+###
+
+GET http://localhost:3000/todos/?priority=HIGH&status=IN%20PROGRESS
+
+###
+
+GET http://localhost:3000/todos/?search_q=Buy
+
+###
+
+GET http://localhost:3000/todos/?category=WORK&status=DONE
+
+###
+
+GET http://localhost:3000/todos/?category=HOME
+
+###
+
+GET http://localhost:3000/todos/?category=LEARNING&priority=HIGH
+
+###
+
+GET http://localhost:3000/todos/5
+
+###
+
+GET http://localhost:3000/agenda/?date=2025-04-20
+
+###
+
+POST http://localhost:3000/todos
+Content-Type: application/json
+
+{
+  "id": 5,
+  "todo": "Review pull requests",
+  "priority": "MEDIUM",
+  "status": "IN PROGRESS",
+  "category": "WORK",
+  "dueDate": "2025-09-20"
+}
+
+###
+
+PUT http://localhost:3000/todos/1
+Content-Type: application/json
+
+{
+  "dueDate": "2025-05-16"
+}
+
+###
+
+DELETE http://localhost:3000/todos/5
+###
